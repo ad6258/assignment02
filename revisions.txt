@@ -1,0 +1,47 @@
+commit d2124780ae6e57f47912c7c0fd15dc09a26addbe (HEAD -> master)
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Fri Sep 26 14:53:54 2025 -0400
+
+    html report created
+
+commit ad29f73b441effc5d7684f7fef623af28d71102d
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Thu Sep 25 22:53:41 2025 -0400
+
+    report created
+
+commit 3bf428572e7c52736b184d87ac0964b9d4a15635 (HEAD -> master)
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Thu Sep 25 22:43:38 2025 -0400
+
+    filterning changed, readme added
+
+commit 537ea31912000149df84db004d17322a348b3057
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Thu Sep 25 20:48:22 2025 -0400
+
+    filtering done - git log added
+
+commit c7e417789063e36fac0030cbcc0accd6ec349c2c
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Thu Sep 25 19:51:03 2025 -0400
+
+    commit not working
+
+commit 25b70de523c3e233eaaa81393bb8697d52bcbdd0
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Thu Sep 25 19:49:41 2025 -0400
+
+    some filtering added
+
+commit 673c5c0df6d64c988dd4fcb390664beb45d11836 (origin/master)
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Wed Sep 24 19:53:48 2025 -0400
+
+    ethernet done
+
+commit ed498fd9d72bdee4e60eb0e18a72677658a9894e
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Wed Sep 24 16:56:52 2025 -0400
+
+    read file

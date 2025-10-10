@@ -1,3 +1,9 @@
+"""
+A simple implementation of the ping command using ICMP Echo Requests.
+
+Author: Atharva Dhupkar (ad6258)
+"""
+
 import argparse
 import os
 import socket
@@ -7,6 +13,13 @@ import time
 import select
 
 def calculate_checksum(data):
+    """
+    Calculate the checksum of the given data.
+    Args:
+        data (bytes): The data to calculate the checksum for.
+    Returns:
+        int: The calculated checksum.
+    """
     checksum = 0
     count_to = (len(data) // 2) * 2
     
@@ -29,6 +42,15 @@ def calculate_checksum(data):
 
 
 def create_icmp_packet(packet_id, sequence, data_size):
+    """
+    Create an ICMP Echo Request packet.
+    Args:
+        packet_id (int): Identifier for the packet
+        sequence (int): Sequence number
+        data_size (int): Size of the data payload
+    Returns:
+        bytes: The constructed ICMP packet
+    """
     icmp_type = 8
     icmp_code = 0
     icmp_checksum = 0
@@ -73,6 +95,15 @@ def parse_icmp(packet):
 
 
 def my_ping(destination, count=None, interval=1.0, packet_size=56, timeout=None):
+    """
+    Send ICMP Echo Request packets to a specified destination.
+    Args:
+        destination (str): The destination host (IP or hostname).
+        count (int, optional): Number of packets to send. If None, send indefinitely.
+        interval (float, optional): Interval in seconds between packets. Default is 1 second.
+        packet_size (int, optional): Size of the ICMP payload in bytes. Default is 56 bytes.
+        timeout (float, optional): Timeout in seconds before ping exits. If None, run indefinitely.
+    """
     try:
         dest_addr = socket.gethostbyname(destination)
     except socket.gaierror:

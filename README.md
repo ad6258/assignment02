@@ -104,5 +104,5 @@ sudo python3 my_traceroute.py 127.0.0.1
 
 **All options combined**
 ```bash
-sudo python3 my_traceroute.py google.com -q 5 -n -S
+sudo python3 my_traceroute.py 8.8.8.8 -q 2 -n -S
 ```

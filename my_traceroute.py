@@ -25,11 +25,9 @@ def resolve_hostname(ip_addr):
         return ip_addr
 
 
-def my_traceroute(destination, max_hops=30, nqueries=3, numeric=False, 
-               show_summary=False):
+def my_traceroute(destination, max_hops=30, nqueries=3, numeric=False, show_summary=False):
     """
     Trace the route to a destination host.
-    
     Args:
         destination (str): Hostname or IP address
         max_hops (int): Maximum number of hops to probe
@@ -43,7 +41,6 @@ def my_traceroute(destination, max_hops=30, nqueries=3, numeric=False,
         print(f"traceroute: cannot resolve {destination}: Unknown host")
         return
     
-    # Create sockets
     try:
         udp_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM, 
                                     socket.IPPROTO_UDP)

@@ -1,47 +1,88 @@
-commit d2124780ae6e57f47912c7c0fd15dc09a26addbe (HEAD -> master)
+commit 1460a4a9f059bc8756a2762db2191e02d39cc602 (HEAD -> main, origin/main)
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Fri Sep 26 14:53:54 2025 -0400
+Date:   Fri Oct 10 15:17:03 2025 -0400
 
-    html report created
+    some docs added
 
-commit ad29f73b441effc5d7684f7fef623af28d71102d
+commit 842d02d997afca24cbad5d026db981d0d02c2fbd
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Thu Sep 25 22:53:41 2025 -0400
+Date:   Fri Oct 10 14:18:17 2025 -0400
 
-    report created
+    traceroute added
 
-commit 3bf428572e7c52736b184d87ac0964b9d4a15635 (HEAD -> master)
+commit 2e554d247488088deb0cdd170013733815cdeef6
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Thu Sep 25 22:43:38 2025 -0400
+Date:   Wed Oct 8 20:31:18 2025 -0400
 
-    filterning changed, readme added
-
-commit 537ea31912000149df84db004d17322a348b3057
+    my ping done
+:...skipping...
+commit 1460a4a9f059bc8756a2762db2191e02d39cc602 (HEAD -> main, origin/main)
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Thu Sep 25 20:48:22 2025 -0400
+Date:   Fri Oct 10 15:17:03 2025 -0400
 
-    filtering done - git log added
+    some docs added
 
-commit c7e417789063e36fac0030cbcc0accd6ec349c2c
+commit 842d02d997afca24cbad5d026db981d0d02c2fbd
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Thu Sep 25 19:51:03 2025 -0400
+Date:   Fri Oct 10 14:18:17 2025 -0400
 
-    commit not working
+    traceroute added
 
-commit 25b70de523c3e233eaaa81393bb8697d52bcbdd0
+commit 2e554d247488088deb0cdd170013733815cdeef6
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Thu Sep 25 19:49:41 2025 -0400
+Date:   Wed Oct 8 20:31:18 2025 -0400
 
-    some filtering added
+    my ping done
 
-commit 673c5c0df6d64c988dd4fcb390664beb45d11836 (origin/master)
+:...skipping...
+commit 1460a4a9f059bc8756a2762db2191e02d39cc602 (HEAD -> main, origin/main)
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Wed Sep 24 19:53:48 2025 -0400
+Date:   Fri Oct 10 15:17:03 2025 -0400
 
-    ethernet done
+    some docs added
 
-commit ed498fd9d72bdee4e60eb0e18a72677658a9894e
+commit 842d02d997afca24cbad5d026db981d0d02c2fbd
 Author: ad6258 <atharvadhupkar@mail.rit.edu>
-Date:   Wed Sep 24 16:56:52 2025 -0400
+Date:   Fri Oct 10 14:18:17 2025 -0400
 
-    read file
+    traceroute added
+
+commit 2e554d247488088deb0cdd170013733815cdeef6
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Wed Oct 8 20:31:18 2025 -0400
+
+    my ping done
+
+commit d4f36c87246096582776966936de63fd1122f33f
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Wed Oct 8 14:02:57 2025 -0400
+:...skipping...
+commit 1460a4a9f059bc8756a2762db2191e02d39cc602 (HEAD -> main, origin/main)
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Fri Oct 10 15:17:03 2025 -0400
+
+    some docs added
+
+commit 842d02d997afca24cbad5d026db981d0d02c2fbd
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Fri Oct 10 14:18:17 2025 -0400
+
+    traceroute added
+
+commit 2e554d247488088deb0cdd170013733815cdeef6
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Wed Oct 8 20:31:18 2025 -0400
+
+    my ping done
+
+commit d4f36c87246096582776966936de63fd1122f33f
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Wed Oct 8 14:02:57 2025 -0400
+
+    args added
+
+commit 3838bd20cb55c46971bcfb8c9befa324a638e522
+Author: ad6258 <atharvadhupkar@mail.rit.edu>
+Date:   Wed Oct 8 11:57:18 2025 -0400
+
+    intial commit
